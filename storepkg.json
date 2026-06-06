@@ -5,7 +5,6 @@
     "author": "koutsie",
     "description": "Plays a looping tune on the vsh",
     "link": "https://github.com/PSP-Archive/vshbgm",
-    "image": "githubusercontent:StoreStation/vshbgmPkg/refs/heads/main/preview.jpg",
     "version": "1.0",
     "download": {
        "remote": "github:PSP-Archive/vshbgm/releases/latest/download/vshbgm.prx",
